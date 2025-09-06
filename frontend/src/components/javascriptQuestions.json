@@ -1,0 +1,16 @@
+[
+    {
+      "id": 1,
+      "question": "What is the output of 1 + '1' in JavaScript?",
+      "options": ["2", "11", "NaN", "Error"],
+      "correctAnswer": 1,
+      "explanation": "In JavaScript, adding a number and a string results in string concatenation."
+    },
+    {
+      "id": 2,
+      "question": "Which HTML tag is used to define an internal style sheet?",
+      "options": ["<style>", "<css>", "<script>", "<link>"],
+      "correctAnswer": 0,
+      "explanation": "The <style> tag is used within the <head> section to define internal CSS."
+    }
+  ]

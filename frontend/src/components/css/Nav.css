@@ -1,0 +1,114 @@
+/* Import Poppins font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto+Slab:wght@400;500;600&display=swap');
+
+.nav {
+  background-color: #414191; /* Dark, near-black background */
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between; /* Space out logo and links */
+  align-items: center; /* Vertically center items */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* Stronger shadow */
+  position: relative; /* Needed for absolute positioning of collapsed content */
+}
+
+.nav-logo {
+  font-weight: 600; /* Use 600 for semi-bold */
+  font-size: 2.2rem; /* Slightly larger logo */
+  font-family: 'Roboto Slab', serif; /* Refined font */
+  color: #f5f5f5; /* Off-white, slightly warmer */
+  text-decoration: none;
+  transition: color 0.3s ease; /* Smooth transition */
+}
+
+.nav-logo:hover {
+  color: #ff6700; /* A vibrant orange on hover - a touch of extravagance */
+}
+
+.nav-toggle {
+  background-color: transparent;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  display: none; /* Hide on large screens, show on small */
+}
+
+.nav-toggle-icon {
+  display: block;
+  width: 36px; /* Larger toggle icon */
+  height: 4px;
+  background-color: #f5f5f5;
+  margin: 8px 0; /* Increased margin */
+  border-radius: 2px; /* Rounded corners for the bars */
+  transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.nav-toggle:hover .nav-toggle-icon {
+  background-color: #ffdb58; /* A golden yellow on hover */
+}
+
+.nav-links-container {
+  display: flex;
+  justify-content: flex-end; /* Push links to the right */
+  flex-wrap: wrap; /* Handle wrapping on very small screens if needed */
+  align-items: center;
+}
+
+.nav-link {
+  color: #eee; /* Very light gray, almost off-white */
+  font-size: 1.1rem; /* Slightly larger font */
+  text-decoration: none;
+  margin-left: 25px; /* Increased spacing */
+  padding: 10px 15px; /* More padding */
+  border-radius: 6px; /* Slightly more rounded corners */
+  transition: color 0.3s ease, background-color 0.3s ease; /* Added background-color transition */
+  font-family: 'Poppins', sans-serif; /* Use Poppins for the links */
+  font-weight: 400;
+}
+
+.nav-link:hover {
+  color: #fff; /* White on hover */
+  background-color: rgba(255, 103, 0, 0.1); /* Very subtle orange background on hover */
+  /* box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);  removed shadow, keep it minimal*/
+}
+
+/* Styles for collapsed navigation on small screens */
+@media (max-width: 768px) {
+  .nav-links-container {
+    display: none; /* Initially hide the links */
+    flex-direction: column; /* Stack links vertically */
+    position: absolute; /* Position absolutely relative to the nav */
+    top: 70px; /* Adjust based on navbar height */
+    right: 0;
+    left: 0;
+    background-color: #ababcf; /* Dark background, same as nav */
+    padding: 10px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 10; /* Ensure it's above other content */
+  }
+
+  .nav-links-container.show {
+    display: flex; /* Show the links when the toggle is clicked */
+  }
+
+  .nav-link {
+    margin-left: 0; /* Remove horizontal margin */
+    margin-bottom: 15px; /* Add vertical margin */
+    width: 100%; /* Full width for each link */
+    text-align: center; /* Center the text */
+  }
+
+  .nav-toggle {
+    display: block; /* Show the toggle button */
+  }
+}
+
+/* Added to fix the issue of the menu not closing. */
+#mynav.collapse:not(.show) {
+    display: none;
+}
+
+#mynav.collapsing {
+    display: block;
+    height: auto !important;
+    overflow: hidden !important;
+}

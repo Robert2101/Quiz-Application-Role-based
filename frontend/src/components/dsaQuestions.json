@@ -1,0 +1,4142 @@
+[
+    {
+        "id": 1,
+        "question": "What is the time complexity of binary search?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Binary search divides the search space in half each time, resulting in logarithmic time complexity."
+    },
+    {
+        "id": 2,
+        "question": "Which data structure allows faster random access to elements?",
+        "options": [
+            "Linked List",
+            "Array List",
+            "Stack",
+            "Queue"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Array List allows O(1) random access due to contiguous memory allocation, unlike Linked List which requires traversal."
+    },
+    {
+        "id": 3,
+        "question": "Which operation is used to remove an element from a stack?",
+        "options": [
+            "Push",
+            "Pop",
+            "Peek",
+            "Enqueue"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Pop removes the top element from a stack, while Push adds an element, Peek views the top, and Enqueue is for queues."
+    },
+    {
+        "id": 4,
+        "question": "Which type of queue allows insertion and deletion at both ends?",
+        "options": [
+            "Circular Queue",
+            "Priority Queue",
+            "Deque",
+            "Simple Queue"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Deque (double-ended queue) supports insertion and deletion at both ends, unlike other queue types."
+    },
+    {
+        "id": 5,
+        "question": "What is the height of a binary tree with one node?",
+        "options": [
+            "0",
+            "1",
+            "2",
+            "-1"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The height of a tree with one node (the root) is 0, as height is the number of edges on the longest path from root to leaf."
+    },
+    {
+        "id": 6,
+        "question": "What does the load factor of a hash table represent?",
+        "options": [
+            "Number of collisions",
+            "Ratio of filled slots to total slots",
+            "Size of the hash table",
+            "Time complexity of insertion"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Load factor is the ratio of filled slots to total slots, indicating when resizing may be needed."
+    },
+    {
+        "id": 7,
+        "question": "What is the worst-case time complexity of Bubble Sort?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Bubble Sort compares and swaps adjacent elements, leading to O(n^2) comparisons in the worst case."
+    },
+    {
+        "id": 8,
+        "question": "Which sorting algorithm uses divide-and-conquer and is stable?",
+        "options": [
+            "Quick Sort",
+            "Heap Sort",
+            "Merge Sort",
+            "Bubble Sort"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Merge Sort divides the array, sorts subarrays, and merges them, maintaining stability with O(n log n) complexity."
+    },
+    {
+        "id": 9,
+        "question": "Which traversal visits the root node between its subtrees?",
+        "options": [
+            "Preorder",
+            "Inorder",
+            "Postorder",
+            "Level-order"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Inorder traversal visits left subtree, root, then right subtree (Left-Root-Right)."
+    },
+    {
+        "id": 10,
+        "question": "Which data structure is commonly used to represent a graph?",
+        "options": [
+            "Array",
+            "Stack",
+            "Adjacency List",
+            "Queue"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Adjacency List represents a graph by storing vertices and their neighbors, efficient for sparse graphs."
+    },
+    {
+        "id": 11,
+        "question": "What does Dijkstra’s algorithm compute?",
+        "options": [
+            "Minimum spanning tree",
+            "Shortest path from a single source",
+            "Topological order",
+            "Maximum flow"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dijkstra’s algorithm finds the shortest path from a single source to all vertices in a weighted graph."
+    },
+    {
+        "id": 12,
+        "question": "What is the balance factor of a node in an AVL tree?",
+        "options": [
+            "Height of left subtree - height of right subtree",
+            "Number of children",
+            "Depth of the node",
+            "Number of nodes in subtree"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The balance factor is the height of the left subtree minus the height of the right subtree, kept between -1 and 1."
+    },
+    {
+        "id": 13,
+        "question": "What is a common choice for the pivot in Quick Sort?",
+        "options": [
+            "First element",
+            "Last element",
+            "Middle element",
+            "Random element"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A random element is often chosen as the pivot to avoid worst-case scenarios in Quick Sort."
+    },
+    {
+        "id": 14,
+        "question": "In a max-heap, what is true about a node’s value?",
+        "options": [
+            "Less than its children",
+            "Greater than its children",
+            "Equal to its children",
+            "No relation to its children"
+        ],
+        "correctAnswer": 1,
+        "explanation": "In a max-heap, each node’s value is greater than or equal to its children’s values."
+    },
+    {
+        "id": 15,
+        "question": "Which algorithm uses Breadth-First Search (BFS) to find the shortest path in an unweighted graph?",
+        "options": [
+            "Dijkstra’s",
+            "Bellman-Ford",
+            "BFS",
+            "Floyd-Warshall"
+        ],
+        "correctAnswer": 2,
+        "explanation": "BFS finds the shortest path in an unweighted graph by exploring nodes level by level."
+    },
+    {
+        "id": 16,
+        "question": "What is a key characteristic of dynamic programming?",
+        "options": [
+            "Greedy choice",
+            "Divide and conquer",
+            "Overlapping subproblems",
+            "Single pass"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dynamic programming solves problems by breaking them into overlapping subproblems and storing solutions."
+    },
+    {
+        "id": 17,
+        "question": "What is a Trie primarily used for?",
+        "options": [
+            "Sorting numbers",
+            "Storing strings",
+            "Graph traversal",
+            "Matrix operations"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A Trie (prefix tree) is used to store and retrieve strings efficiently, often for dictionary or autocomplete."
+    },
+    {
+        "id": 18,
+        "question": "Which graph type is required for topological sorting?",
+        "options": [
+            "Undirected graph",
+            "Weighted graph",
+            "Directed Acyclic Graph (DAG)",
+            "Complete graph"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Topological sorting requires a Directed Acyclic Graph (DAG) to order vertices based on dependencies."
+    },
+    {
+        "id": 19,
+        "question": "What is the best-case time complexity of Insertion Sort?",
+        "options": [
+            "O(n^2)",
+            "O(n)",
+            "O(n log n)",
+            "O(1)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Insertion Sort has O(n) best-case complexity when the array is already sorted, requiring minimal swaps."
+    },
+    {
+        "id": 20,
+        "question": "What is a property of a Red-Black tree?",
+        "options": [
+            "All leaves are red",
+            "Root is always black",
+            "Every node has two children",
+            "All paths have equal length"
+        ],
+        "correctAnswer": 1,
+        "explanation": "In a Red-Black tree, the root is always black to maintain balance and ensure logarithmic height."
+    },
+    {
+        "id": 21,
+        "question": "What does Kruskal’s algorithm find?",
+        "options": [
+            "Shortest path",
+            "Minimum spanning tree",
+            "Topological order",
+            "Maximum flow"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Kruskal’s algorithm finds the minimum spanning tree by selecting edges in increasing order of weight."
+    },
+    {
+        "id": 22,
+        "question": "What is true about a Binary Search Tree (BST)?",
+        "options": [
+            "Left child is greater than parent",
+            "Right child is less than parent",
+            "Left child is less than or equal to parent",
+            "All nodes have two children"
+        ],
+        "correctAnswer": 2,
+        "explanation": "In a BST, the left child’s value is less than or equal to the parent’s, and the right child’s is greater."
+    },
+    {
+        "id": 23,
+        "question": "What does the Floyd-Warshall algorithm compute?",
+        "options": [
+            "Single source shortest path",
+            "Minimum spanning tree",
+            "All-pairs shortest paths",
+            "Topological sort"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Floyd-Warshall computes the shortest paths between all pairs of vertices in a weighted graph."
+    },
+    {
+        "id": 24,
+        "question": "Which technique resolves hash table collisions?",
+        "options": [
+            "Binary search",
+            "Chaining",
+            "Heapification",
+            "Merging"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Chaining resolves collisions by storing multiple elements in the same slot using a linked list."
+    },
+    {
+        "id": 25,
+        "question": "What is a common application of Depth-First Search (DFS)?",
+        "options": [
+            "Shortest path in weighted graph",
+            "Cycle detection in graphs",
+            "Minimum spanning tree",
+            "All-pairs shortest paths"
+        ],
+        "correctAnswer": 1,
+        "explanation": "DFS is commonly used for cycle detection by tracking visited nodes in a graph."
+    },
+    {
+        "id": 26,
+        "question": "What is a B-Tree primarily used for?",
+        "options": [
+            "In-memory sorting",
+            "Disk-based storage",
+            "Graph traversal",
+            "Priority queue"
+        ],
+        "correctAnswer": 1,
+        "explanation": "B-Trees are used for disk-based storage, minimizing disk I/O with a balanced structure."
+    },
+    {
+        "id": 27,
+        "question": "What is the time complexity of Selection Sort?",
+        "options": [
+            "O(n log n)",
+            "O(n)",
+            "O(n^2)",
+            "O(log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Selection Sort repeatedly finds the minimum element and places it in the sorted portion, taking O(n^2) time."
+    },
+    {
+        "id": 28,
+        "question": "What can the Bellman-Ford algorithm detect?",
+        "options": [
+            "Minimum spanning tree",
+            "Negative weight cycles",
+            "Topological order",
+            "Maximum flow"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bellman-Ford detects negative weight cycles while computing single-source shortest paths."
+    },
+    {
+        "id": 29,
+        "question": "What is a key feature of a Splay Tree?",
+        "options": [
+            "Fixed height",
+            "Self-adjusting",
+            "All leaves at same level",
+            "Strictly binary"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Splay Trees self-adjust by moving accessed nodes to the root via rotations, optimizing future accesses."
+    },
+    {
+        "id": 30,
+        "question": "What does Prim’s algorithm compute?",
+        "options": [
+            "Shortest path",
+            "Minimum spanning tree",
+            "Topological sort",
+            "All-pairs shortest paths"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Prim’s algorithm builds a minimum spanning tree by greedily adding the smallest edge to the growing tree."
+    },
+    {
+        "id": 31,
+        "question": "Which approach solves the 0/1 Knapsack problem efficiently?",
+        "options": [
+            "Greedy",
+            "Divide and conquer",
+            "Dynamic programming",
+            "Backtracking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dynamic programming solves the 0/1 Knapsack problem by building a table of subproblem solutions."
+    },
+    {
+        "id": 32,
+        "question": "What is the primary use of the Union-Find data structure?",
+        "options": [
+            "Sorting arrays",
+            "Tracking connected components",
+            "Priority queue",
+            "String matching"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Union-Find tracks connected components in a graph by supporting union and find operations."
+    },
+    {
+        "id": 33,
+        "question": "What is the time complexity of Radix Sort for n numbers with d digits?",
+        "options": [
+            "O(n log n)",
+            "O(d * n)",
+            "O(n^2)",
+            "O(d * log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Radix Sort processes each digit of n numbers, taking O(d * n) time where d is the number of digits."
+    },
+    {
+        "id": 34,
+        "question": "What is a Segment Tree used for?",
+        "options": [
+            "Graph traversal",
+            "Range queries",
+            "String matching",
+            "Sorting"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Segment Trees efficiently handle range queries and updates on arrays, such as sum or minimum queries."
+    },
+    {
+        "id": 35,
+        "question": "Which problem is commonly solved using backtracking?",
+        "options": [
+            "Shortest path",
+            "N-Queens",
+            "Minimum spanning tree",
+            "All-pairs shortest paths"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Backtracking solves the N-Queens problem by trying placements and undoing invalid moves."
+    },
+    {
+        "id": 36,
+        "question": "What is a Fenwick Tree used for?",
+        "options": [
+            "Graph traversal",
+            "Cumulative frequency queries",
+            "String matching",
+            "Sorting"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Fenwick Trees (Binary Indexed Trees) efficiently handle cumulative frequency queries and updates."
+    },
+    {
+        "id": 37,
+        "question": "What is a limitation of Counting Sort?",
+        "options": [
+            "Requires comparison",
+            "Works only for integers",
+            "O(n^2) complexity",
+            "Unstable sorting"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Counting Sort works only for integers within a known range, as it uses counting arrays."
+    },
+    {
+        "id": 38,
+        "question": "Which approach is used to find the Longest Common Subsequence?",
+        "options": [
+            "Greedy",
+            "Divide and conquer",
+            "Dynamic programming",
+            "Backtracking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dynamic programming builds a table to find the longest common subsequence of two strings."
+    },
+    {
+        "id": 39,
+        "question": "What is a Skip List used for?",
+        "options": [
+            "Graph traversal",
+            "Fast search and insertion",
+            "Matrix operations",
+            "Sorting"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Skip Lists provide fast search, insertion, and deletion with expected O(log n) time using layered lists."
+    },
+    {
+        "id": 40,
+        "question": "What is the A* algorithm used for?",
+        "options": [
+            "Minimum spanning tree",
+            "Shortest path with heuristics",
+            "Topological sort",
+            "All-pairs shortest paths"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A* uses heuristics to find the shortest path efficiently in a weighted graph."
+    },
+    {
+        "id": 41,
+        "question": "What operation is supported by a Disjoint Set data structure?",
+        "options": [
+            "Sorting",
+            "Union and Find",
+            "Range queries",
+            "String matching"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Disjoint Set supports Union (merging sets) and Find (checking set membership) operations."
+    },
+    {
+        "id": 42,
+        "question": "What is a key requirement for Bucket Sort?",
+        "options": [
+            "Uniformly distributed input",
+            "Sorted input",
+            "Binary input",
+            "Fixed-size input"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Bucket Sort requires uniformly distributed input to evenly distribute elements into buckets."
+    },
+    {
+        "id": 43,
+        "question": "What is the KMP algorithm used for?",
+        "options": [
+            "Sorting",
+            "String matching",
+            "Graph traversal",
+            "Range queries"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The KMP (Knuth-Morris-Pratt) algorithm efficiently performs string matching using a prefix table."
+    },
+    {
+        "id": 44,
+        "question": "What is a Treap?",
+        "options": [
+            "A type of graph",
+            "A balanced binary search tree",
+            "A sorting algorithm",
+            "A hash table"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A Treap is a balanced binary search tree that uses random priorities to maintain balance."
+    },
+    {
+        "id": 45,
+        "question": "What does the Ford-Fulkerson algorithm compute?",
+        "options": [
+            "Shortest path",
+            "Minimum spanning tree",
+            "Maximum flow",
+            "Topological sort"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Ford-Fulkerson computes the maximum flow in a flow network using augmenting paths."
+    },
+    {
+        "id": 46,
+        "question": "What is a Suffix Tree used for?",
+        "options": [
+            "Graph traversal",
+            "String pattern matching",
+            "Sorting",
+            "Range queries"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Suffix Trees are used for efficient string pattern matching and substring searches."
+    },
+    {
+        "id": 47,
+        "question": "Which algorithm computes the Convex Hull of a set of points?",
+        "options": [
+            "Dijkstra’s",
+            "Graham’s Scan",
+            "Bellman-Ford",
+            "Kruskal’s"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Graham’s Scan computes the Convex Hull by sorting points and building the hull iteratively."
+    },
+    {
+        "id": 48,
+        "question": "What type of sequence is required for Bitonic Sort?",
+        "options": [
+            "Random sequence",
+            "Bitonic sequence",
+            "Sorted sequence",
+            "Binary sequence"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bitonic Sort requires a bitonic sequence (increasing then decreasing or vice versa) to sort efficiently."
+    },
+    {
+        "id": 49,
+        "question": "Which technique does the Rabin-Karp algorithm use?",
+        "options": [
+            "Dynamic programming",
+            "Hashing",
+            "Divide and conquer",
+            "Greedy"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Rabin-Karp uses hashing to efficiently find pattern matches in a string."
+    },
+    {
+        "id": 50,
+        "question": "What is an Interval Tree used for?",
+        "options": [
+            "Graph traversal",
+            "Interval overlap queries",
+            "Sorting",
+            "String matching"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Interval Trees efficiently handle queries about overlapping intervals, such as time or range overlaps."
+    },
+    {
+        "id": 51,
+        "question": "What is the space complexity of a binary search algorithm?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Binary search uses a constant amount of extra space, making its space complexity O(1) in iterative implementations."
+    },
+    {
+        "id": 52,
+        "question": "Which data structure is used to implement a LIFO behavior?",
+        "options": [
+            "Queue",
+            "Stack",
+            "Heap",
+            "Tree"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A stack follows Last-In-First-Out (LIFO) behavior, where the last element added is the first to be removed."
+    },
+    {
+        "id": 53,
+        "question": "What is the primary advantage of a circular queue over a linear queue?",
+        "options": [
+            "Faster insertion",
+            "Better space utilization",
+            "Simpler implementation",
+            "Constant time access"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A circular queue reuses empty spaces after dequeuing, improving space utilization compared to a linear queue."
+    },
+    {
+        "id": 54,
+        "question": "Which tree traversal visits nodes in a level-by-level manner?",
+        "options": [
+            "Inorder",
+            "Preorder",
+            "Postorder",
+            "Breadth-First"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Breadth-First traversal (or level-order) visits nodes level by level, using a queue."
+    },
+    {
+        "id": 55,
+        "question": "What is the worst-case time complexity of inserting into a hash table with chaining?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "In the worst case, all keys hash to the same slot, forming a linked list, making insertion O(n)."
+    },
+    {
+        "id": 56,
+        "question": "Which algorithm is used to find the strongly connected components in a directed graph?",
+        "options": [
+            "Dijkstra’s",
+            "Kosaraju’s",
+            "Prim’s",
+            "Kruskal’s"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Kosaraju’s algorithm uses two DFS passes to find strongly connected components in a directed graph."
+    },
+    {
+        "id": 57,
+        "question": "What is the time complexity of accessing an element in an array?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Arrays allow direct access to elements via indices, resulting in O(1) time complexity."
+    },
+    {
+        "id": 58,
+        "question": "Which sorting algorithm has the best average-case time complexity?",
+        "options": [
+            "Bubble Sort",
+            "Selection Sort",
+            "Quick Sort",
+            "Insertion Sort"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Quick Sort has an average-case time complexity of O(n log n), better than O(n^2) for others."
+    },
+    {
+        "id": 59,
+        "question": "What is the purpose of a priority queue?",
+        "options": [
+            "Random access",
+            "LIFO behavior",
+            "Serve elements based on priority",
+            "FIFO behavior"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A priority queue serves elements based on their priority, typically implemented using a heap."
+    },
+    {
+        "id": 60,
+        "question": "Which data structure is best suited for implementing a dictionary?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Hash Table",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Hash Tables provide O(1) average-case time for key-value lookups, ideal for dictionaries."
+    },
+    {
+        "id": 61,
+        "question": "What is the time complexity of Heap Sort?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Heap Sort builds a heap in O(n) and extracts elements in O(n log n), resulting in O(n log n) overall."
+    },
+    {
+        "id": 62,
+        "question": "Which algorithm is used to detect a cycle in an undirected graph?",
+        "options": [
+            "BFS",
+            "DFS",
+            "Dijkstra’s",
+            "Both BFS and DFS"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Both BFS and DFS can detect cycles in an undirected graph by checking for back edges."
+    },
+    {
+        "id": 63,
+        "question": "What is the main advantage of an AVL tree over a binary search tree?",
+        "options": [
+            "Faster insertion",
+            "Self-balancing",
+            "Simpler structure",
+            "Less memory"
+        ],
+        "correctAnswer": 1,
+        "explanation": "AVL trees maintain balance, ensuring O(log n) time for operations, unlike unbalanced BSTs."
+    },
+    {
+        "id": 64,
+        "question": "Which data structure is used in a recursive function call stack?",
+        "options": [
+            "Queue",
+            "Stack",
+            "Heap",
+            "Tree"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Recursive function calls are managed using a stack to store return addresses and local variables."
+    },
+    {
+        "id": 65,
+        "question": "What is the time complexity of deleting the minimum element from a min-heap?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Deleting the minimum element from a min-heap involves removing the root and re-heapifying, taking O(log n)."
+    },
+    {
+        "id": 66,
+        "question": "Which algorithm solves the all-pairs shortest path problem in a graph with negative weights?",
+        "options": [
+            "Dijkstra’s",
+            "Bellman-Ford",
+            "Floyd-Warshall",
+            "Prim’s"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Floyd-Warshall handles negative weights and computes shortest paths between all pairs of vertices."
+    },
+    {
+        "id": 67,
+        "question": "What is the primary use of a doubly linked list?",
+        "options": [
+            "Random access",
+            "Bidirectional traversal",
+            "Constant time insertion",
+            "Sorting"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Doubly linked lists allow traversal in both directions, unlike singly linked lists."
+    },
+    {
+        "id": 68,
+        "question": "Which sorting algorithm is not comparison-based?",
+        "options": [
+            "Quick Sort",
+            "Merge Sort",
+            "Radix Sort",
+            "Heap Sort"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Radix Sort is non-comparison-based, sorting by processing digits of numbers."
+    },
+    {
+        "id": 69,
+        "question": "What is the worst-case time complexity of searching in a binary search tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "In a skewed BST, searching can take O(n) time, as it may resemble a linked list."
+    },
+    {
+        "id": 70,
+        "question": "Which data structure is used to implement undo functionality in applications?",
+        "options": [
+            "Queue",
+            "Stack",
+            "Heap",
+            "Tree"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A stack is used for undo functionality, as it follows LIFO to revert the most recent action."
+    },
+    {
+        "id": 71,
+        "question": "What is the time complexity of finding the median in a max-heap?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Finding the median in a max-heap requires traversing to find the middle element, taking O(n)."
+    },
+    {
+        "id": 72,
+        "question": "Which algorithm is used to find the minimum cut in a flow network?",
+        "options": [
+            "Dijkstra’s",
+            "Ford-Fulkerson",
+            "Kruskal’s",
+            "Prim’s"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Ford-Fulkerson can find the minimum cut in a flow network using the max-flow min-cut theorem."
+    },
+    {
+        "id": 73,
+        "question": "What is the purpose of a bloom filter?",
+        "options": [
+            "Exact membership testing",
+            "Approximate membership testing",
+            "Sorting",
+            "Graph traversal"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A bloom filter provides approximate membership testing with possible false positives but no false negatives."
+    },
+    {
+        "id": 74,
+        "question": "Which traversal is used to create a copy of a binary tree?",
+        "options": [
+            "Inorder",
+            "Preorder",
+            "Postorder",
+            "Level-order"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Preorder traversal (root, left, right) is used to create a copy of a binary tree by visiting nodes in construction order."
+    },
+    {
+        "id": 75,
+        "question": "What is the time complexity of inserting into a balanced binary search tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Balanced BSTs like AVL or Red-Black trees maintain balance, ensuring O(log n) insertion time."
+    },
+    {
+        "id": 76,
+        "question": "Which algorithm is used to find the longest path in a DAG?",
+        "options": [
+            "Dijkstra’s",
+            "Topological Sort with DP",
+            "Bellman-Ford",
+            "Floyd-Warshall"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Topological Sort with dynamic programming finds the longest path in a Directed Acyclic Graph."
+    },
+    {
+        "id": 77,
+        "question": "What is the space complexity of Merge Sort?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Merge Sort requires O(n) extra space for merging subarrays during the sorting process."
+    },
+    {
+        "id": 78,
+        "question": "Which data structure is used to implement a breadth-first search?",
+        "options": [
+            "Stack",
+            "Queue",
+            "Heap",
+            "Tree"
+        ],
+        "correctAnswer": 1,
+        "explanation": "BFS uses a queue to explore nodes level by level in a graph or tree."
+    },
+    {
+        "id": 79,
+        "question": "What is the time complexity of matrix chain multiplication using dynamic programming?",
+        "options": [
+            "O(n)",
+            "O(n^2)",
+            "O(n^3)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Matrix chain multiplication uses dynamic programming with O(n^3) time to find the optimal parenthesization."
+    },
+    {
+        "id": 80,
+        "question": "Which algorithm is used to compress data using a dictionary-based approach?",
+        "options": [
+            "Huffman Coding",
+            "Run-Length Encoding",
+            "Lempel-Ziv-Welch (LZW)",
+            "Arithmetic Coding"
+        ],
+        "correctAnswer": 2,
+        "explanation": "LZW uses a dictionary-based approach to compress data by replacing repeated patterns."
+    },
+    {
+        "id": 81,
+        "question": "What is the time complexity of searching in a skip list?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Skip lists have expected O(log n) search time due to their layered structure."
+    },
+    {
+        "id": 82,
+        "question": "Which data structure is used to implement a LRU cache?",
+        "options": [
+            "Array",
+            "Hash Map and Doubly Linked List",
+            "Stack",
+            "Queue"
+        ],
+        "correctAnswer": 1,
+        "explanation": "An LRU cache uses a hash map for O(1) lookups and a doubly linked list for O(1) updates."
+    },
+    {
+        "id": 83,
+        "question": "What is the time complexity of building a binary heap from an array?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Building a binary heap takes O(n) time using the heapify process, not O(n log n)."
+    },
+    {
+        "id": 84,
+        "question": "Which algorithm is used to find the shortest path in a graph with negative weights?",
+        "options": [
+            "Dijkstra’s",
+            "Bellman-Ford",
+            "A*",
+            "Prim’s"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bellman-Ford handles negative weights and finds the shortest path from a single source."
+    },
+    {
+        "id": 85,
+        "question": "What is the primary use of a suffix array?",
+        "options": [
+            "Graph traversal",
+            "String pattern matching",
+            "Sorting",
+            "Range queries"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Suffix arrays are used for efficient string pattern matching and substring searches."
+    },
+    {
+        "id": 86,
+        "question": "Which sorting algorithm is adaptive?",
+        "options": [
+            "Quick Sort",
+            "Merge Sort",
+            "Insertion Sort",
+            "Heap Sort"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Insertion Sort is adaptive, performing better on partially sorted arrays with O(n) best-case time."
+    },
+    {
+        "id": 87,
+        "question": "What is the time complexity of finding the kth smallest element using a min-heap?",
+        "options": [
+            "O(k)",
+            "O(k log n)",
+            "O(n log n)",
+            "O(n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Extracting the minimum k times from a min-heap takes O(k log n) time."
+    },
+    {
+        "id": 88,
+        "question": "Which algorithm is used to find the maximum subarray sum?",
+        "options": [
+            "Kadane’s",
+            "Dijkstra’s",
+            "Kruskal’s",
+            "Prim’s"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Kadane’s algorithm finds the maximum subarray sum in O(n) time using dynamic programming."
+    },
+    {
+        "id": 89,
+        "question": "What is the space complexity of a depth-first search in a graph?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "DFS uses O(n) space for the recursion stack and visited nodes in a graph with n vertices."
+    },
+    {
+        "id": 90,
+        "question": "Which data structure is used to implement a min-heap?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Stack",
+            "Queue"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A min-heap is typically implemented using an array for efficient parent-child access."
+    },
+    {
+        "id": 91,
+        "question": "What is the time complexity of the Union operation in a Union-Find data structure with path compression?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(α(n))"
+        ],
+        "correctAnswer": 3,
+        "explanation": "With path compression, Union-Find operations have an amortized time complexity of O(α(n)), where α is the inverse Ackermann function."
+    },
+    {
+        "id": 92,
+        "question": "Which algorithm is used to encode data based on frequency of symbols?",
+        "options": [
+            "Huffman Coding",
+            "Run-Length Encoding",
+            "LZW",
+            "Arithmetic Coding"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Huffman Coding builds a variable-length prefix code based on symbol frequencies."
+    },
+    {
+        "id": 93,
+        "question": "What is the time complexity of inserting into a B-Tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "B-Trees maintain balance, ensuring O(log n) time for insertion due to their multi-way structure."
+    },
+    {
+        "id": 94,
+        "question": "Which data structure is used for efficient range minimum queries?",
+        "options": [
+            "Segment Tree",
+            "Hash Table",
+            "Stack",
+            "Queue"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Segment Trees support efficient range minimum queries in O(log n) time."
+    },
+    {
+        "id": 95,
+        "question": "What is the time complexity of the Knuth-Morris-Pratt (KMP) algorithm for string matching?",
+        "options": [
+            "O(n)",
+            "O(m + n)",
+            "O(n^2)",
+            "O(m * n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "KMP takes O(m) to build the prefix table and O(n) to match, where m is the pattern length and n is the text length."
+    },
+    {
+        "id": 96,
+        "question": "Which algorithm is used to find the shortest path in a maze?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Dijkstra’s",
+            "Both BFS and Dijkstra’s"
+        ],
+        "correctAnswer": 1,
+        "explanation": "BFS finds the shortest path in an unweighted graph like a maze by exploring level by level."
+    },
+    {
+        "id": 97,
+        "question": "What is the time complexity of updating a Fenwick Tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Fenwick Trees support updates in O(log n) time by updating affected indices."
+    },
+    {
+        "id": 98,
+        "question": "Which algorithm is used to solve the traveling salesman problem approximately?",
+        "options": [
+            "Nearest Neighbor",
+            "Dijkstra’s",
+            "Bellman-Ford",
+            "Floyd-Warshall"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The Nearest Neighbor algorithm provides an approximate solution to the TSP by greedily choosing the closest city."
+    },
+    {
+        "id": 99,
+        "question": "What is the space complexity of Quick Sort?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Quick Sort uses O(log n) space for the recursion stack in the average case."
+    },
+    {
+        "id": 100,
+        "question": "Which data structure is used to implement a topological sort?",
+        "options": [
+            "Stack",
+            "Queue",
+            "Heap",
+            "Both Stack and Queue"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Topological sort can use a stack (DFS-based) or queue (Kahn’s algorithm) to order vertices."
+    },
+    {
+        "id": 101,
+        "question": "What is the time complexity of finding the lowest common ancestor in a binary tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Finding the LCA in a binary tree takes O(n) time by traversing from the root to find the common ancestor."
+    },
+    {
+        "id": 102,
+        "question": "Which algorithm is used to find the edit distance between two strings?",
+        "options": [
+            "KMP",
+            "Rabin-Karp",
+            "Dynamic Programming",
+            "Greedy"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dynamic programming computes the edit distance (Levenshtein distance) using a matrix in O(m*n) time."
+    },
+    {
+        "id": 103,
+        "question": "What is the primary use of a circular linked list?",
+        "options": [
+            "Random access",
+            "Continuous looping",
+            "Constant time insertion",
+            "Sorting"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Circular linked lists allow continuous looping, useful in applications like round-robin scheduling."
+    },
+    {
+        "id": 104,
+        "question": "Which algorithm is used to find the convex hull incrementally?",
+        "options": [
+            "Graham’s Scan",
+            "Jarvis March",
+            "Quick Hull",
+            "All of the above"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Graham’s Scan, Jarvis March, and Quick Hull are all algorithms for computing the convex hull."
+    },
+    {
+        "id": 105,
+        "question": "What is the time complexity of counting sort for a range of k?",
+        "options": [
+            "O(n)",
+            "O(n + k)",
+            "O(n^2)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Counting sort takes O(n + k) time, where n is the number of elements and k is the range of values."
+    },
+    {
+        "id": 106,
+        "question": "Which data structure is used to implement a spell checker?",
+        "options": [
+            "Trie",
+            "Heap",
+            "Stack",
+            "Queue"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Tries are used in spell checkers to efficiently store and search for valid words."
+    },
+    {
+        "id": 107,
+        "question": "What is the time complexity of the Longest Increasing Subsequence problem using dynamic programming?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The LIS problem is solved in O(n^2) using dynamic programming, though O(n log n) solutions exist with advanced techniques."
+    },
+    {
+        "id": 108,
+        "question": "Which algorithm is used to find the bipartite nature of a graph?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Both DFS and BFS",
+            "Dijkstra’s"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Both DFS and BFS can check if a graph is bipartite by coloring vertices and detecting conflicts."
+    },
+    {
+        "id": 109,
+        "question": "What is the time complexity of inserting into a Treap?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Treaps maintain balance using random priorities, ensuring expected O(log n) insertion time."
+    },
+    {
+        "id": 110,
+        "question": "Which data structure is used to implement a sliding window minimum?",
+        "options": [
+            "Stack",
+            "Queue",
+            "Deque",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A deque is used to maintain a sliding window minimum by storing indices of potential minimums."
+    },
+    {
+        "id": 111,
+        "question": "What is the time complexity of the Rabin-Karp algorithm for string matching?",
+        "options": [
+            "O(n)",
+            "O(m + n)",
+            "O(m * n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Rabin-Karp has an average-case time of O(m + n), but worst-case is O(m * n) due to hash collisions."
+    },
+    {
+        "id": 112,
+        "question": "Which algorithm is used to find the articulation points in a graph?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Dijkstra’s",
+            "Kruskal’s"
+        ],
+        "correctAnswer": 0,
+        "explanation": "DFS is used to find articulation points by computing discovery and low-link values."
+    },
+    {
+        "id": 113,
+        "question": "What is the space complexity of a trie for storing n strings of length m?",
+        "options": [
+            "O(n)",
+            "O(m)",
+            "O(n * m)",
+            "O(n + m)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A trie requires O(n * m) space to store all characters of n strings of length m."
+    },
+    {
+        "id": 114,
+        "question": "Which algorithm is used to solve the job scheduling problem with deadlines?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A greedy approach selects jobs with the highest profit that fit within deadlines."
+    },
+    {
+        "id": 115,
+        "question": "What is the time complexity of finding the diameter of a binary tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The diameter is found by computing the height of subtrees for each node, taking O(n) time."
+    },
+    {
+        "id": 116,
+        "question": "Which data structure is used to implement a priority queue efficiently?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Binary Heap",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Binary heaps provide O(log n) time for insertion and deletion, ideal for priority queues."
+    },
+    {
+        "id": 117,
+        "question": "What is the time complexity of the Boyer-Moore string matching algorithm in the best case?",
+        "options": [
+            "O(n)",
+            "O(m + n)",
+            "O(n / m)",
+            "O(m * n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Boyer-Moore can skip multiple characters, achieving O(n / m) in the best case."
+    },
+    {
+        "id": 118,
+        "question": "Which algorithm is used to find the minimum number of coins for a given amount?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming solves the coin change problem optimally for any coin denominations."
+    },
+    {
+        "id": 119,
+        "question": "What is the time complexity of checking if a binary tree is balanced?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Checking balance requires computing heights of all subtrees, taking O(n) time."
+    },
+    {
+        "id": 120,
+        "question": "Which data structure is used to implement a monotonic queue?",
+        "options": [
+            "Stack",
+            "Deque",
+            "Heap",
+            "Array"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A deque is used for a monotonic queue to maintain elements in increasing or decreasing order."
+    },
+    {
+        "id": 121,
+        "question": "What is the time complexity of the Hungarian algorithm for bipartite matching?",
+        "options": [
+            "O(n^2)",
+            "O(n^3)",
+            "O(n log n)",
+            "O(n^4)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Hungarian algorithm solves bipartite matching in O(n^3) time."
+    },
+    {
+        "id": 122,
+        "question": "Which algorithm is used to find the kth smallest element in two sorted arrays?",
+        "options": [
+            "Merge Sort",
+            "Binary Search",
+            "Quick Select",
+            "Heap Merge"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Binary search efficiently finds the kth smallest element in O(log n + log m) time."
+    },
+    {
+        "id": 123,
+        "question": "What is the time complexity of inserting into a Red-Black tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Red-Black trees maintain balance, ensuring O(log n) time for insertion with rotations."
+    },
+    {
+        "id": 124,
+        "question": "Which data structure is used to implement a disjoint set with path compression?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Tree",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Disjoint sets use a tree structure with path compression for efficient union and find operations."
+    },
+    {
+        "id": 125,
+        "question": "What is the time complexity of Shell Sort in the worst case?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^1.5)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Shell Sort’s worst-case time complexity is O(n^2), though it can be improved with specific gap sequences."
+    },
+    {
+        "id": 126,
+        "question": "Which algorithm is used to find the shortest path in a grid with obstacles?",
+        "options": [
+            "DFS",
+            "BFS",
+            "A*",
+            "Both BFS and A*"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Both BFS (for unweighted) and A* (for weighted with heuristics) can find the shortest path in a grid."
+    },
+    {
+        "id": 127,
+        "question": "What is the space complexity of a Fenwick Tree for n elements?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A Fenwick Tree requires O(n) space to store the tree array for n elements."
+    },
+    {
+        "id": 128,
+        "question": "Which algorithm is used to find the maximum matching in a bipartite graph?",
+        "options": [
+            "Ford-Fulkerson",
+            "Kruskal’s",
+            "Prim’s",
+            "Dijkstra’s"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Ford-Fulkerson can be adapted to find the maximum matching in a bipartite graph."
+    },
+    {
+        "id": 129,
+        "question": "What is the time complexity of the Closest Pair of Points algorithm using divide and conquer?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The divide-and-conquer approach for the closest pair problem takes O(n log n) time."
+    },
+    {
+        "id": 130,
+        "question": "Which data structure is used to implement a text editor’s undo-redo functionality?",
+        "options": [
+            "Stack",
+            "Queue",
+            "Two Stacks",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Two stacks are used: one for undo and one for redo, to manage the history of operations."
+    },
+    {
+        "id": 131,
+        "question": "What is the time complexity of the Activity Selection problem using a greedy approach?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The greedy approach sorts activities by finish time (O(n log n)) and selects in O(n)."
+    },
+    {
+        "id": 132,
+        "question": "Which algorithm is used to find the strongly connected components in a graph in linear time?",
+        "options": [
+            "Tarjan’s",
+            "Kosaraju’s",
+            "Both Tarjan’s and Kosaraju’s",
+            "Dijkstra’s"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Tarjan’s algorithm finds strongly connected components in O(V + E) time using a single DFS."
+    },
+    {
+        "id": 133,
+        "question": "What is the time complexity of checking if a graph is connected?",
+        "options": [
+            "O(1)",
+            "O(V)",
+            "O(V + E)",
+            "O(V^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Using BFS or DFS, checking connectivity takes O(V + E) time for a graph with V vertices and E edges."
+    },
+    {
+        "id": 134,
+        "question": "Which data structure is used to implement a binary indexed tree?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A binary indexed tree (Fenwick Tree) is implemented using an array for efficient updates and queries."
+    },
+    {
+        "id": 135,
+        "question": "What is the time complexity of the Fractional Knapsack problem using a greedy approach?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Fractional Knapsack sorts items by value-to-weight ratio (O(n log n)) and selects greedily."
+    },
+    {
+        "id": 136,
+        "question": "Which algorithm is used to find the minimum spanning tree in a dense graph?",
+        "options": [
+            "Kruskal’s",
+            "Prim’s",
+            "Both Kruskal’s and Prim’s",
+            "Dijkstra’s"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Prim’s algorithm is more efficient for dense graphs due to its adjacency matrix implementation."
+    },
+    {
+        "id": 137,
+        "question": "What is the time complexity of inverting a binary tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Inverting a binary tree requires swapping children of all nodes, taking O(n) time."
+    },
+    {
+        "id": 138,
+        "question": "Which data structure is used to implement a queue with O(1) enqueue and dequeue?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Circular Array",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A circular array implements a queue with O(1) enqueue and dequeue by reusing space."
+    },
+    {
+        "id": 139,
+        "question": "What is the time complexity of the Longest Palindromic Substring problem using dynamic programming?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dynamic programming solves the LPS problem in O(n^2) time using a table."
+    },
+    {
+        "id": 140,
+        "question": "Which algorithm is used to find the bridges in a graph?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Dijkstra’s",
+            "Kruskal’s"
+        ],
+        "correctAnswer": 0,
+        "explanation": "DFS finds bridges by computing discovery and low-link values in O(V + E) time."
+    },
+    {
+        "id": 141,
+        "question": "What is the time complexity of Bitonic Sort?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n log^2 n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Bitonic Sort takes O(n log^2 n) time due to its recursive bitonic sequence comparisons."
+    },
+    {
+        "id": 142,
+        "question": "Which data structure is used to implement a tournament tree?",
+        "options": [
+            "Heap",
+            "Trie",
+            "Stack",
+            "Queue"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A tournament tree is a binary heap used to find the winner of pairwise comparisons."
+    },
+    {
+        "id": 143,
+        "question": "What is the time complexity of cycle detection in a directed graph?",
+        "options": [
+            "O(1)",
+            "O(V)",
+            "O(V + E)",
+            "O(V^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Cycle detection using DFS or BFS takes O(V + E) time in a directed graph."
+    },
+    {
+        "id": 144,
+        "question": "Which approach solves the Subset Sum problem efficiently?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming solves the Subset Sum problem in pseudo-polynomial time."
+    },
+    {
+        "id": 145,
+        "question": "What is the time complexity of checking if a binary tree is a BST?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Checking if a tree is a BST requires validating each node’s range, taking O(n) time."
+    },
+    {
+        "id": 146,
+        "question": "Which data structure is used to implement a sparse table for range queries?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Heap",
+            "Tree"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Sparse tables use a 2D array for efficient range queries like minimum or GCD."
+    },
+    {
+        "id": 147,
+        "question": "What is the time complexity of the Push-Relabel algorithm for maximum flow?",
+        "options": [
+            "O(V^2 E)",
+            "O(V^3)",
+            "O(V E^2)",
+            "O(V^4)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The Push-Relabel algorithm has a time complexity of O(V^2 E) for maximum flow."
+    },
+    {
+        "id": 148,
+        "question": "Which algorithm is used to find the kth largest element in an unsorted array?",
+        "options": [
+            "Quick Select",
+            "Merge Sort",
+            "Binary Search",
+            "Heap Sort"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Quick Select finds the kth largest element in O(n) average time using partitioning."
+    },
+    {
+        "id": 149,
+        "question": "What is the time complexity of Suffix Array construction using DC3/Skew algorithm?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The DC3/Skew algorithm constructs a suffix array in O(n) time."
+    },
+    {
+        "id": 150,
+        "question": "Which data structure is used for heavy-light decomposition of a tree?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Tree",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Heavy-light decomposition uses the tree structure to break paths into heavy and light edges."
+    },
+    {
+        "id": 151,
+        "question": "What is the time complexity of inserting an element at the end of a dynamic array when resizing is not required?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Inserting at the end of a dynamic array is O(1) when there is enough capacity, as it only updates the last index."
+    },
+    {
+        "id": 152,
+        "question": "Which data structure is best suited for implementing a text buffer in a text editor?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Rope",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A Rope data structure efficiently handles large strings and operations like insertion and deletion in text editors."
+    },
+    {
+        "id": 153,
+        "question": "What is the primary purpose of a min-max heap?",
+        "options": [
+            "Sorting arrays",
+            "Finding both minimum and maximum efficiently",
+            "Implementing queues",
+            "Graph traversal"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A min-max heap allows O(1) access to both the minimum and maximum elements, useful in certain algorithms."
+    },
+    {
+        "id": 154,
+        "question": "Which algorithm is used to find the shortest path in a weighted DAG?",
+        "options": [
+            "Dijkstra’s",
+            "Bellman-Ford",
+            "Topological Sort with DP",
+            "Floyd-Warshall"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Topological Sort with dynamic programming finds the shortest path in a weighted DAG in O(V + E) time."
+    },
+    {
+        "id": 155,
+        "question": "What is the space complexity of a binary tree traversal using recursion?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Recursive binary tree traversal uses O(n) space in the worst case due to the recursion stack for a skewed tree."
+    },
+    {
+        "id": 156,
+        "question": "Which data structure is used to implement a queue with O(1) operations for all functions?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Circular Array",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A circular array implements a queue with O(1) enqueue and dequeue by reusing space efficiently."
+    },
+    {
+        "id": 157,
+        "question": "What is the time complexity of finding the height of a binary tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Finding the height requires visiting all nodes in the worst case, taking O(n) time."
+    },
+    {
+        "id": 158,
+        "question": "Which algorithm is used to find the maximum flow in a network with multiple sources and sinks?",
+        "options": [
+            "Ford-Fulkerson",
+            "Dinic’s",
+            "Both Ford-Fulkerson and Dinic’s",
+            "Kruskal’s"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Both Ford-Fulkerson and Dinic’s can be adapted to handle multiple sources and sinks by adding super nodes."
+    },
+    {
+        "id": 159,
+        "question": "What is the primary advantage of a self-balancing binary search tree?",
+        "options": [
+            "Constant time operations",
+            "Guaranteed O(log n) operations",
+            "Simpler implementation",
+            "Less memory usage"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Self-balancing BSTs like AVL or Red-Black trees ensure O(log n) time for operations by maintaining balance."
+    },
+    {
+        "id": 160,
+        "question": "Which data structure is used to implement a monotonic stack?",
+        "options": [
+            "Queue",
+            "Stack",
+            "Deque",
+            "Heap"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A monotonic stack maintains elements in increasing or decreasing order, useful in problems like histogram processing."
+    },
+    {
+        "id": 161,
+        "question": "What is the time complexity of the Quick Select algorithm in the average case?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Quick Select finds the kth smallest element in O(n) average time using partitioning."
+    },
+    {
+        "id": 162,
+        "question": "Which algorithm is used to find the minimum number of jumps to reach the end of an array?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Both Greedy and Dynamic Programming"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Both greedy (O(n)) and dynamic programming (O(n^2)) can solve the minimum jumps problem."
+    },
+    {
+        "id": 163,
+        "question": "What is the time complexity of searching in a B+ tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "B+ trees ensure O(log n) search time due to their balanced multi-way structure."
+    },
+    {
+        "id": 164,
+        "question": "Which data structure is used to implement a binary search efficiently?",
+        "options": [
+            "Linked List",
+            "Sorted Array",
+            "Stack",
+            "Queue"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A sorted array allows binary search in O(log n) time due to direct index access."
+    },
+    {
+        "id": 165,
+        "question": "What is the time complexity of the Longest Common Substring problem using dynamic programming?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dynamic programming solves the Longest Common Substring problem in O(n^2) time using a matrix."
+    },
+    {
+        "id": 166,
+        "question": "Which algorithm is used to find the shortest path in a graph with negative cycles?",
+        "options": [
+            "Dijkstra’s",
+            "Bellman-Ford",
+            "Floyd-Warshall",
+            "Both Bellman-Ford and Floyd-Warshall"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Both Bellman-Ford and Floyd-Warshall can detect negative cycles and compute shortest paths."
+    },
+    {
+        "id": 167,
+        "question": "What is the space complexity of a breadth-first search in a graph?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(V)",
+            "O(V + E)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "BFS uses O(V + E) space for the queue and visited set in a graph with V vertices and E edges."
+    },
+    {
+        "id": 168,
+        "question": "Which sorting algorithm is best suited for linked lists?",
+        "options": [
+            "Quick Sort",
+            "Merge Sort",
+            "Heap Sort",
+            "Bubble Sort"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Merge Sort is efficient for linked lists as it avoids random access, with O(n log n) time."
+    },
+    {
+        "id": 169,
+        "question": "What is the time complexity of deleting a node from a Red-Black tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Red-Black trees maintain balance, ensuring O(log n) time for deletion with rotations."
+    },
+    {
+        "id": 170,
+        "question": "Which data structure is used to implement a trie with efficient space usage?",
+        "options": [
+            "Array",
+            "Hash Map",
+            "Linked List",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A hash map-based trie reduces space by storing only necessary child pointers."
+    },
+    {
+        "id": 171,
+        "question": "What is the time complexity of the Dinic’s algorithm for maximum flow?",
+        "options": [
+            "O(V^2 E)",
+            "O(E V log V)",
+            "O(E^2 V)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Dinic’s algorithm runs in O(V^2 E) time for maximum flow using level graphs and blocking flows."
+    },
+    {
+        "id": 172,
+        "question": "Which algorithm is used to find the kth smallest element in a binary search tree?",
+        "options": [
+            "Inorder Traversal",
+            "Preorder Traversal",
+            "Postorder Traversal",
+            "Level-order Traversal"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Inorder traversal of a BST yields sorted order, allowing the kth element to be found in O(n) time."
+    },
+    {
+        "id": 173,
+        "question": "What is the primary use of a van Emde Boas tree?",
+        "options": [
+            "Graph traversal",
+            "Fast integer operations",
+            "String matching",
+            "Sorting"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Van Emde Boas trees provide fast operations like insertion and successor for integers in a bounded universe."
+    },
+    {
+        "id": 174,
+        "question": "Which algorithm is used to solve the 0/1 Knapsack problem approximately?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Greedy with Fractional Relaxation"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A greedy approach with fractional relaxation provides an approximate solution to the 0/1 Knapsack problem."
+    },
+    {
+        "id": 175,
+        "question": "What is the time complexity of finding the union of two disjoint sets?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(α(n))"
+        ],
+        "correctAnswer": 3,
+        "explanation": "With path compression and union by rank, the Union-Find union operation takes O(α(n)) amortized time."
+    },
+    {
+        "id": 151,
+        "question": "What is the time complexity of inserting an element at the end of a dynamic array when resizing is not required?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Inserting at the end of a dynamic array is O(1) when there is enough capacity, as it only updates the last index."
+    },
+    {
+        "id": 152,
+        "question": "Which data structure is best suited for implementing a text buffer in a text editor?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Rope",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A Rope data structure efficiently handles large strings and operations like insertion and deletion in text editors."
+    },
+    {
+        "id": 153,
+        "question": "What is the primary purpose of a min-max heap?",
+        "options": [
+            "Sorting arrays",
+            "Finding both minimum and maximum efficiently",
+            "Implementing queues",
+            "Graph traversal"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A min-max heap allows O(1) access to both the minimum and maximum elements, useful in certain algorithms."
+    },
+    {
+        "id": 154,
+        "question": "Which algorithm is used to find the shortest path in a weighted DAG?",
+        "options": [
+            "Dijkstra’s",
+            "Bellman-Ford",
+            "Topological Sort with DP",
+            "Floyd-Warshall"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Topological Sort with dynamic programming finds the shortest path in a weighted DAG in O(V + E) time."
+    },
+    {
+        "id": 155,
+        "question": "What is the space complexity of a binary tree traversal using recursion?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Recursive binary tree traversal uses O(n) space in the worst case due to the recursion stack for a skewed tree."
+    },
+    {
+        "id": 156,
+        "question": "Which data structure is used to implement a queue with O(1) operations for all functions?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Circular Array",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A circular array implements a queue with O(1) enqueue and dequeue by reusing space efficiently."
+    },
+    {
+        "id": 157,
+        "question": "What is the time complexity of finding the height of a binary tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Finding the height requires visiting all nodes in the worst case, taking O(n) time."
+    },
+    {
+        "id": 158,
+        "question": "Which algorithm is used to find the maximum flow in a network with multiple sources and sinks?",
+        "options": [
+            "Ford-Fulkerson",
+            "Dinic’s",
+            "Both Ford-Fulkerson and Dinic’s",
+            "Kruskal’s"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Both Ford-Fulkerson and Dinic’s can be adapted to handle multiple sources and sinks by adding super nodes."
+    },
+    {
+        "id": 159,
+        "question": "What is the primary advantage of a self-balancing binary search tree?",
+        "options": [
+            "Constant time operations",
+            "Guaranteed O(log n) operations",
+            "Simpler implementation",
+            "Less memory usage"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Self-balancing BSTs like AVL or Red-Black trees ensure O(log n) time for operations by maintaining balance."
+    },
+    {
+        "id": 160,
+        "question": "Which data structure is used to implement a monotonic stack?",
+        "options": [
+            "Queue",
+            "Stack",
+            "Deque",
+            "Heap"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A monotonic stack maintains elements in increasing or decreasing order, useful in problems like histogram processing."
+    },
+    {
+        "id": 161,
+        "question": "What is the time complexity of the Quick Select algorithm in the average case?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Quick Select finds the kth smallest element in O(n) average time using partitioning."
+    },
+    {
+        "id": 162,
+        "question": "Which algorithm is used to find the minimum number of jumps to reach the end of an array?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Both Greedy and Dynamic Programming"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Both greedy (O(n)) and dynamic programming (O(n^2)) can solve the minimum jumps problem."
+    },
+    {
+        "id": 163,
+        "question": "What is the time complexity of searching in a B+ tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "B+ trees ensure O(log n) search time due to their balanced multi-way structure."
+    },
+    {
+        "id": 164,
+        "question": "Which data structure is used to implement a binary search efficiently?",
+        "options": [
+            "Linked List",
+            "Sorted Array",
+            "Stack",
+            "Queue"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A sorted array allows binary search in O(log n) time due to direct index access."
+    },
+    {
+        "id": 165,
+        "question": "What is the time complexity of the Longest Common Substring problem using dynamic programming?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dynamic programming solves the Longest Common Substring problem in O(n^2) time using a matrix."
+    },
+    {
+        "id": 166,
+        "question": "Which algorithm is used to find the shortest path in a graph with negative cycles?",
+        "options": [
+            "Dijkstra’s",
+            "Bellman-Ford",
+            "Floyd-Warshall",
+            "Both Bellman-Ford and Floyd-Warshall"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Both Bellman-Ford and Floyd-Warshall can detect negative cycles and compute shortest paths."
+    },
+    {
+        "id": 167,
+        "question": "What is the space complexity of a breadth-first search in a graph?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(V)",
+            "O(V + E)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "BFS uses O(V + E) space for the queue and visited set in a graph with V vertices and E edges."
+    },
+    {
+        "id": 168,
+        "question": "Which sorting algorithm is best suited for linked lists?",
+        "options": [
+            "Quick Sort",
+            "Merge Sort",
+            "Heap Sort",
+            "Bubble Sort"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Merge Sort is efficient for linked lists as it avoids random access, with O(n log n) time."
+    },
+    {
+        "id": 169,
+        "question": "What is the time complexity of deleting a node from a Red-Black tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Red-Black trees maintain balance, ensuring O(log n) time for deletion with rotations."
+    },
+    {
+        "id": 170,
+        "question": "Which data structure is used to implement a trie with efficient space usage?",
+        "options": [
+            "Array",
+            "Hash Map",
+            "Linked List",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A hash map-based trie reduces space by storing only necessary child pointers."
+    },
+    {
+        "id": 171,
+        "question": "What is the time complexity of Dinic’s algorithm for maximum flow?",
+        "options": [
+            "O(V^2 E)",
+            "O(E V log V)",
+            "O(E^2 V)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Dinic’s algorithm runs in O(V^2 E) time for maximum flow using level graphs and blocking flows."
+    },
+    {
+        "id": 172,
+        "question": "Which algorithm is used to find the kth smallest element in a binary search tree?",
+        "options": [
+            "Inorder Traversal",
+            "Preorder Traversal",
+            "Postorder Traversal",
+            "Level-order Traversal"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Inorder traversal of a BST yields sorted order, allowing the kth element to be found in O(n) time."
+    },
+    {
+        "id": 173,
+        "question": "What is the primary use of a van Emde Boas tree?",
+        "options": [
+            "Graph traversal",
+            "Fast integer operations",
+            "String matching",
+            "Sorting"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Van Emde Boas trees provide fast operations like insertion and successor for integers in a bounded universe."
+    },
+    {
+        "id": 174,
+        "question": "Which algorithm is used to solve the 0/1 Knapsack problem approximately?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Greedy with Fractional Relaxation"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A greedy approach with fractional relaxation provides an approximate solution to the 0/1 Knapsack problem."
+    },
+    {
+        "id": 175,
+        "question": "What is the time complexity of finding the union of two disjoint sets?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(α(n))"
+        ],
+        "correctAnswer": 3,
+        "explanation": "With path compression and union by rank, the Union-Find union operation takes O(α(n)) amortized time."
+    },
+    {
+        "id": 176,
+        "question": "Which data structure is used to implement a sparse graph?",
+        "options": [
+            "Adjacency Matrix",
+            "Adjacency List",
+            "Edge List",
+            "Both Adjacency List and Edge List"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Adjacency lists and edge lists are space-efficient for sparse graphs, unlike adjacency matrices."
+    },
+    {
+        "id": 177,
+        "question": "What is the time complexity of Merge Sort for linked lists?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Merge Sort for linked lists takes O(n log n) time, efficient due to sequential access."
+    },
+    {
+        "id": 178,
+        "question": "Which algorithm is used to find the Eulerian path in a graph?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Fleury’s",
+            "Dijkstra’s"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Fleury’s algorithm finds an Eulerian path or circuit in a graph with specific degree conditions."
+    },
+    {
+        "id": 179,
+        "question": "What is the space complexity of a segment tree for range sum queries?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A segment tree requires O(n) space to store the tree nodes for an array of size n."
+    },
+    {
+        "id": 180,
+        "question": "Which algorithm is used to find the minimum number of platforms required for trains?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A greedy approach sorts arrival and departure times to find the minimum platforms in O(n log n)."
+    },
+    {
+        "id": 181,
+        "question": "What is the time complexity of checking if a graph is a tree?",
+        "options": [
+            "O(1)",
+            "O(V)",
+            "O(V + E)",
+            "O(V^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Checking if a graph is a tree involves verifying connectivity and no cycles using DFS/BFS in O(V + E)."
+    },
+    {
+        "id": 182,
+        "question": "Which data structure is used to implement a persistent data structure?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Tree with Path Copying",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Persistent data structures use trees with path copying to maintain previous versions efficiently."
+    },
+    {
+        "id": 183,
+        "question": "What is the time complexity of the Aho-Corasick algorithm for multiple pattern matching?",
+        "options": [
+            "O(n)",
+            "O(m + n)",
+            "O(m * n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Aho-Corasick builds a trie in O(m) and searches in O(n + matches), where m is pattern length and n is text length."
+    },
+    {
+        "id": 184,
+        "question": "Which algorithm is used to find the maximum independent set in a tree?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming on trees solves the maximum independent set problem in O(n) time."
+    },
+    {
+        "id": 185,
+        "question": "What is the time complexity of inserting into a Fibonacci heap?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Fibonacci heaps support O(1) insertion by adding nodes to the root list."
+    },
+    {
+        "id": 186,
+        "question": "Which data structure is used to implement a suffix trie?",
+        "options": [
+            "Array",
+            "Tree",
+            "Hash Map",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A suffix trie is a tree where each path from root to leaf represents a suffix of the string."
+    },
+    {
+        "id": 187,
+        "question": "What is the time complexity of the Closest Pair of Points algorithm in 1D?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sorting the points (O(n log n)) and scanning (O(n)) finds the closest pair in 1D."
+    },
+    {
+        "id": 188,
+        "question": "Which algorithm is used to find the minimum cost path in a grid?",
+        "options": [
+            "Dijkstra’s",
+            "Dynamic Programming",
+            "BFS",
+            "Both Dijkstra’s and Dynamic Programming"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Both Dijkstra’s (for weighted grids) and dynamic programming (for uniform grids) can find the minimum cost path."
+    },
+    {
+        "id": 189,
+        "question": "What is the space complexity of a sparse table for range queries?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A sparse table uses O(n log n) space to store precomputed ranges for efficient queries."
+    },
+    {
+        "id": 190,
+        "question": "Which data structure is used to implement a deque efficiently?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Circular Array",
+            "Both Circular Array and Linked List"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Both circular arrays and linked lists support O(1) operations for a deque."
+    },
+    {
+        "id": 191,
+        "question": "What is the time complexity of the Longest Palindromic Subsequence problem?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dynamic programming solves the Longest Palindromic Subsequence in O(n^2) time using a table."
+    },
+    {
+        "id": 192,
+        "question": "Which algorithm is used to find the dominators in a flow graph?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Lengauer-Tarjan",
+            "Dijkstra’s"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Lengauer-Tarjan algorithm efficiently finds dominators in a flow graph in near-linear time."
+    },
+    {
+        "id": 193,
+        "question": "What is the time complexity of constructing a suffix tree using Ukkonen’s algorithm?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Ukkonen’s algorithm constructs a suffix tree in O(n) time for a string of length n."
+    },
+    {
+        "id": 194,
+        "question": "Which algorithm is used to solve the interval scheduling problem?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A greedy approach selects intervals with the earliest finish time to maximize the number of non-overlapping intervals."
+    },
+    {
+        "id": 195,
+        "question": "What is the time complexity of finding the kth ancestor of a node in a tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Using binary lifting, the kth ancestor can be found in O(log n) time after O(n log n) preprocessing."
+    },
+    {
+        "id": 196,
+        "question": "Which data structure is used to implement a scapegoat tree?",
+        "options": [
+            "Array",
+            "Binary Search Tree",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A scapegoat tree is a self-balancing binary search tree that rebuilds subtrees to maintain balance."
+    },
+    {
+        "id": 197,
+        "question": "What is the time complexity of the Hopcroft-Karp algorithm for bipartite matching?",
+        "options": [
+            "O(V E)",
+            "O(V^2)",
+            "O(E √V)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Hopcroft-Karp runs in O(E √V) time for maximum bipartite matching using BFS and DFS."
+    },
+    {
+        "id": 198,
+        "question": "Which algorithm is used to find the shortest cycle in a graph?",
+        "options": [
+            "Dijkstra’s",
+            "Floyd-Warshall",
+            "BFS",
+            "Bellman-Ford"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Floyd-Warshall can be modified to find the shortest cycle by checking the diagonal of the distance matrix."
+    },
+    {
+        "id": 199,
+        "question": "What is the space complexity of a binary heap for n elements?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A binary heap requires O(n) space to store n elements in an array."
+    },
+    {
+        "id": 200,
+        "question": "Which data structure is used to implement a cartesian tree?",
+        "options": [
+            "Array",
+            "Binary Tree",
+            "Heap",
+            "Both Binary Tree and Heap"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A cartesian tree is both a binary tree (by order) and a heap (by value), used in range queries."
+    },
+    {
+        "id": 201,
+        "question": "What is the time complexity of the Fractional Knapsack problem?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Fractional Knapsack sorts items by value-to-weight ratio in O(n log n) and selects greedily."
+    },
+    {
+        "id": 202,
+        "question": "Which algorithm is used to find the transitive closure of a graph?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Floyd-Warshall",
+            "Dijkstra’s"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Floyd-Warshall computes the transitive closure in O(V^3) time by checking reachability."
+    },
+    {
+        "id": 203,
+        "question": "What is the time complexity of inserting into a splay tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Splay trees have amortized O(log n) insertion time due to splaying operations."
+    },
+    {
+        "id": 204,
+        "question": "Which data structure is used to implement a disjoint set with rank heuristic?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Tree",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Disjoint sets use a tree structure with rank heuristic to optimize union operations."
+    },
+    {
+        "id": 205,
+        "question": "What is the time complexity of the Graham’s Scan algorithm for convex hull?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Graham’s Scan sorts points (O(n log n)) and builds the hull in O(n), totaling O(n log n)."
+    },
+    {
+        "id": 206,
+        "question": "Which algorithm is used to find the maximum clique in a graph?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Backtracking is used to find the maximum clique by exploring all possible vertex combinations."
+    },
+    {
+        "id": 207,
+        "question": "What is the space complexity of a suffix array for a string of length n?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A suffix array requires O(n) space to store the indices of all suffixes."
+    },
+    {
+        "id": 208,
+        "question": "Which data structure is used to implement a tournament sort?",
+        "options": [
+            "Heap",
+            "Trie",
+            "Stack",
+            "Queue"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Tournament sort uses a binary heap to repeatedly find the winner of pairwise comparisons."
+    },
+    {
+        "id": 209,
+        "question": "What is the time complexity of the Longest Increasing Subsequence problem using binary search?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Using binary search, the LIS problem is solved in O(n log n) by maintaining an active list."
+    },
+    {
+        "id": 210,
+        "question": "Which algorithm is used to find the chromatic number of a graph?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Backtracking determines the chromatic number by trying all possible color assignments."
+    },
+    {
+        "id": 211,
+        "question": "What is the time complexity of deleting the maximum element from a Fibonacci heap?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Fibonacci heaps support O(log n) amortized time for deleting the maximum element."
+    },
+    {
+        "id": 212,
+        "question": "Which data structure is used to implement a link-cut tree?",
+        "options": [
+            "Array",
+            "Splay Tree",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Link-cut trees use splay trees to maintain dynamic connectivity in forests."
+    },
+    {
+        "id": 213,
+        "question": "What is the time complexity of the Jarvis March algorithm for convex hull?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n h)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Jarvis March takes O(n h) time, where h is the number of hull points, by selecting the next point iteratively."
+    },
+    {
+        "id": 214,
+        "question": "Which algorithm is used to find the minimum vertex cover in a bipartite graph?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "König’s",
+            "Backtracking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "König’s theorem relates the minimum vertex cover to the maximum matching in bipartite graphs."
+    },
+    {
+        "id": 215,
+        "question": "What is the time complexity of checking if a binary tree is a complete binary tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Checking for a complete binary tree requires visiting all nodes to verify the structure, taking O(n)."
+    },
+    {
+        "id": 216,
+        "question": "Which data structure is used to implement a wavelet tree?",
+        "options": [
+            "Array",
+            "Binary Tree",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Wavelet trees use a binary tree structure to support rank and select queries on sequences."
+    },
+    {
+        "id": 217,
+        "question": "What is the time complexity of the Edmonds-Karp algorithm for maximum flow?",
+        "options": [
+            "O(V E^2)",
+            "O(V^2 E)",
+            "O(E V log V)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Edmonds-Karp uses BFS to find augmenting paths, running in O(V E^2) time."
+    },
+    {
+        "id": 218,
+        "question": "Which algorithm is used to find the minimum number of swaps to sort an array?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Cycle Detection",
+            "Backtracking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Cycle detection in the permutation graph finds the minimum swaps needed to sort an array."
+    },
+    {
+        "id": 219,
+        "question": "What is the space complexity of a B+ tree for n keys?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A B+ tree requires O(n) space to store n keys across its nodes."
+    },
+    {
+        "id": 220,
+        "question": "Which data structure is used to implement a heavy-light decomposition?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Tree",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Heavy-light decomposition uses the tree structure to optimize path and subtree queries."
+    },
+    {
+        "id": 221,
+        "question": "What is the time complexity of the Z-algorithm for string matching?",
+        "options": [
+            "O(n)",
+            "O(m + n)",
+            "O(m * n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Z-algorithm computes the Z-array in O(m + n) time for pattern matching."
+    },
+    {
+        "id": 222,
+        "question": "Which algorithm is used to find the maximum bipartite matching in a graph?",
+        "options": [
+            "Ford-Fulkerson",
+            "Kruskal’s",
+            "Prim’s",
+            "Dijkstra’s"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Ford-Fulkerson can be adapted to find the maximum bipartite matching using a flow network."
+    },
+    {
+        "id": 223,
+        "question": "What is the time complexity of checking if a graph is bipartite?",
+        "options": [
+            "O(1)",
+            "O(V)",
+            "O(V + E)",
+            "O(V^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Checking if a graph is bipartite using BFS or DFS takes O(V + E) time."
+    },
+    {
+        "id": 224,
+        "question": "Which data structure is used to implement a leftist heap?",
+        "options": [
+            "Array",
+            "Binary Tree",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A leftist heap is a binary heap with a structural property to ensure efficient merging."
+    },
+    {
+        "id": 225,
+        "question": "What is the time complexity of Manacher’s algorithm for finding the longest palindromic substring?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Manacher’s algorithm finds the longest palindromic substring in O(n) time using symmetry."
+    },
+    {
+        "id": 226,
+        "question": "Which algorithm is used to find the minimum spanning tree in a sparse graph?",
+        "options": [
+            "Kruskal’s",
+            "Prim’s",
+            "Both Kruskal’s and Prim’s",
+            "Dijkstra’s"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Kruskal’s algorithm is more efficient for sparse graphs due to its edge-based approach."
+    },
+    {
+        "id": 227,
+        "question": "What is the time complexity of finding the level of a node in a binary tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Finding the level requires traversing from the root to the node, taking O(n) in the worst case."
+    },
+    {
+        "id": 228,
+        "question": "Which data structure is used to implement a pairing heap?",
+        "options": [
+            "Array",
+            "Binary Tree",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A pairing heap is a self-adjusting heap with efficient merge operations."
+    },
+    {
+        "id": 229,
+        "question": "What is the time complexity of the Subset Sum problem using dynamic programming?",
+        "options": [
+            "O(n)",
+            "O(n * sum)",
+            "O(n^2)",
+            "O(2^n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming solves Subset Sum in O(n * sum) time, pseudo-polynomial for sum."
+    },
+    {
+        "id": 230,
+        "question": "Which algorithm is used to find the maximum sum rectangle in a 2D matrix?",
+        "options": [
+            "Kadane’s",
+            "Dynamic Programming",
+            "Greedy",
+            "Both Kadane’s and Dynamic Programming"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Kadane’s algorithm is extended with dynamic programming to find the maximum sum rectangle."
+    },
+    {
+        "id": 231,
+        "question": "What is the time complexity of checking if a graph has a Hamiltonian cycle?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n!)",
+            "O(2^n)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Checking for a Hamiltonian cycle is NP-complete, typically solved in O(2^n) using backtracking."
+    },
+    {
+        "id": 232,
+        "question": "Which data structure is used to implement a compressed trie?",
+        "options": [
+            "Array",
+            "Tree",
+            "Hash Map",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A compressed trie is a tree that merges single-child paths to save space."
+    },
+    {
+        "id": 233,
+        "question": "What is the time complexity of the Push-Relabel algorithm with gap heuristic?",
+        "options": [
+            "O(V^2 E)",
+            "O(V^3)",
+            "O(V E^2)",
+            "O(V^4)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Push-Relabel algorithm with gap heuristic runs in O(V^3) time for maximum flow."
+    },
+    {
+        "id": 234,
+        "question": "Which algorithm is used to find the minimum number of coins for a given amount approximately?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A greedy approach can approximate the minimum coins for certain coin denominations."
+    },
+    {
+        "id": 235,
+        "question": "What is the time complexity of finding the centroid of a tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Finding the centroid requires computing subtree sizes, taking O(n) time."
+    },
+    {
+        "id": 236,
+        "question": "Which data structure is used to implement a binomial heap?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Forest of Binomial Trees",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A binomial heap is a forest of binomial trees, supporting efficient merge operations."
+    },
+    {
+        "id": 237,
+        "question": "What is the time complexity of Karger’s algorithm for minimum cut?",
+        "options": [
+            "O(V)",
+            "O(E log V)",
+            "O(V^2 E^2 log V)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Karger’s randomized algorithm runs in O(V^2 E^2 log V) with high probability for minimum cut."
+    },
+    {
+        "id": 238,
+        "question": "Which algorithm is used to find the longest path in a tree?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Dynamic Programming",
+            "Both DFS and Dynamic Programming"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Both DFS and dynamic programming can find the longest path (diameter) in a tree in O(n)."
+    },
+    {
+        "id": 239,
+        "question": "What is the space complexity of a van Emde Boas tree for a universe of size u?",
+        "options": [
+            "O(1)",
+            "O(log u)",
+            "O(u)",
+            "O(u log u)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A van Emde Boas tree requires O(u) space for a universe of size u."
+    },
+    {
+        "id": 240,
+        "question": "Which data structure is used to implement a ternary search tree?",
+        "options": [
+            "Array",
+            "Binary Tree",
+            "Ternary Tree",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A ternary search tree uses three children per node for efficient string storage and retrieval."
+    },
+    {
+        "id": 241,
+        "question": "What is the time complexity of Quick Sort in the worst case?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Quick Sort’s worst-case time is O(n^2) when the pivot selection is poor, like in a sorted array."
+    },
+    {
+        "id": 242,
+        "question": "Which algorithm is used to find the minimum number of operations to transform one string to another?",
+        "options": [
+            "KMP",
+            "Dynamic Programming",
+            "Rabin-Karp",
+            "Greedy"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming computes the edit distance between two strings in O(m*n) time."
+    },
+    {
+        "id": 243,
+        "question": "What is the time complexity of finding the shortest path in a binary tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Finding the shortest path requires traversing the tree, taking O(n) time in the worst case."
+    },
+    {
+        "id": 244,
+        "question": "Which data structure is used to implement a finger tree?",
+        "options": [
+            "Array",
+            "Binary Tree",
+            "2-3 Tree",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Finger trees are based on 2-3 trees, providing efficient access to elements at both ends."
+    },
+    {
+        "id": 245,
+        "question": "What is the time complexity of Tarjan’s algorithm for finding articulation points?",
+        "options": [
+            "O(V)",
+            "O(V + E)",
+            "O(V^2)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Tarjan’s algorithm finds articulation points in O(V + E) time using a single DFS."
+    },
+    {
+        "id": 246,
+        "question": "Which algorithm is used to find the optimal binary search tree?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming computes the optimal BST in O(n^3) time based on access frequencies."
+    },
+    {
+        "id": 247,
+        "question": "What is the time complexity of cycle detection in an undirected graph?",
+        "options": [
+            "O(1)",
+            "O(V)",
+            "O(V + E)",
+            "O(V^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Cycle detection using DFS or BFS takes O(V + E) time in an undirected graph."
+    },
+    {
+        "id": 248,
+        "question": "Which data structure is used to implement a k-d tree?",
+        "options": [
+            "Array",
+            "Binary Tree",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A k-d tree is a binary tree for organizing points in k-dimensional space."
+    },
+    {
+        "id": 249,
+        "question": "What is the time complexity of the Longest Common Prefix problem using a trie?",
+        "options": [
+            "O(n)",
+            "O(m)",
+            "O(m * n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Using a trie, the LCP problem takes O(m * n) time, where m is the average string length and n is the number of strings."
+    },
+    {
+        "id": 250,
+        "question": "Which algorithm is used to find the minimum number of edges to cover all vertices in a graph?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Maximum Matching",
+            "Backtracking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The minimum edge cover is related to the maximum matching in a graph, solvable using matching algorithms."
+    },
+    {
+        "id": 251,
+        "question": "What is the time complexity of finding the median in a sorted array?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "In a sorted array, the median can be accessed in O(1) time by selecting the middle element(s)."
+    },
+    {
+        "id": 252,
+        "question": "Which data structure is used to implement a priority queue with decrease-key operation?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Fibonacci Heap",
+            "Stack"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Fibonacci heaps support O(1) amortized decrease-key, making them ideal for priority queues in algorithms like Dijkstra’s."
+    },
+    {
+        "id": 253,
+        "question": "What is the time complexity of the Knapsack problem with fractional items using a greedy approach?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The fractional Knapsack problem sorts items by value-to-weight ratio in O(n log n) and selects greedily."
+    },
+    {
+        "id": 254,
+        "question": "Which algorithm is used to find the shortest path in a graph with unit weights?",
+        "options": [
+            "Dijkstra’s",
+            "Bellman-Ford",
+            "BFS",
+            "Floyd-Warshall"
+        ],
+        "correctAnswer": 2,
+        "explanation": "BFS finds the shortest path in a graph with unit weights in O(V + E) time, as all edges have equal weight."
+    },
+    {
+        "id": 255,
+        "question": "What is the space complexity of an adjacency list for a graph with V vertices and E edges?",
+        "options": [
+            "O(V)",
+            "O(E)",
+            "O(V + E)",
+            "O(V^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "An adjacency list requires O(V + E) space to store vertices and their neighboring edges."
+    },
+    {
+        "id": 256,
+        "question": "Which data structure is used to implement a suffix array efficiently?",
+        "options": [
+            "Array",
+            "Tree",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A suffix array is implemented as an array storing indices of sorted suffixes of a string."
+    },
+    {
+        "id": 257,
+        "question": "What is the time complexity of the Counting Sort algorithm?",
+        "options": [
+            "O(n)",
+            "O(n + k)",
+            "O(n log n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Counting Sort takes O(n + k) time, where n is the number of elements and k is the range of values."
+    },
+    {
+        "id": 258,
+        "question": "Which algorithm is used to find the minimum number of operations to make a string palindrome?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming computes the minimum operations to make a string palindrome in O(n^2) time."
+    },
+    {
+        "id": 259,
+        "question": "What is the time complexity of checking if a binary tree is height-balanced?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Checking if a binary tree is height-balanced requires computing heights of all subtrees, taking O(n) time."
+    },
+    {
+        "id": 260,
+        "question": "Which data structure is used to implement a range tree?",
+        "options": [
+            "Array",
+            "Binary Tree",
+            "Heap",
+            "Trie"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A range tree is a binary tree used for efficient range queries in multi-dimensional spaces."
+    },
+    {
+        "id": 261,
+        "question": "What is the time complexity of the Gale-Shapley algorithm for stable matching?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Gale-Shapley algorithm for stable matching runs in O(n^2) time for n participants."
+    },
+    {
+        "id": 262,
+        "question": "Which algorithm is used to find the shortest path in a graph with negative weights but no negative cycles?",
+        "options": [
+            "Dijkstra’s",
+            "Bellman-Ford",
+            "A*",
+            "BFS"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bellman-Ford handles negative weights and finds the shortest path in O(V E) time."
+    },
+    {
+        "id": 263,
+        "question": "What is the space complexity of a binary search tree for n nodes?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A binary search tree requires O(n) space to store n nodes."
+    },
+    {
+        "id": 264,
+        "question": "Which data structure is used to implement a bloom filter?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Tree",
+            "Heap"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A bloom filter uses a bit array with multiple hash functions for approximate membership testing."
+    },
+    {
+        "id": 265,
+        "question": "What is the time complexity of the Longest Common Subsequence problem using dynamic programming?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dynamic programming solves the LCS problem in O(n^2) time using a 2D table."
+    },
+    {
+        "id": 266,
+        "question": "Which algorithm is used to find the minimum number of moves to solve a sliding puzzle?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Dijkstra’s",
+            "A*"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A* with a heuristic like Manhattan distance efficiently solves sliding puzzles."
+    },
+    {
+        "id": 267,
+        "question": "What is the time complexity of inserting into a skip list?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Skip lists have expected O(log n) insertion time due to their probabilistic layered structure."
+    },
+    {
+        "id": 268,
+        "question": "Which data structure is used to implement a quadtree?",
+        "options": [
+            "Array",
+            "Binary Tree",
+            "Tree with Four Children",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A quadtree is a tree where each node has four children, used for 2D spatial partitioning."
+    },
+    {
+        "id": 269,
+        "question": "What is the time complexity of the Quick Hull algorithm for convex hull?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Quick Hull has an average-case time of O(n log n) but can be O(n^2) in the worst case."
+    },
+    {
+        "id": 270,
+        "question": "Which algorithm is used to find the minimum number of cuts to partition a string into palindromes?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming solves the palindrome partitioning problem in O(n^2) time."
+    },
+    {
+        "id": 271,
+        "question": "What is the time complexity of finding the kth smallest element in a max-heap?",
+        "options": [
+            "O(k)",
+            "O(k log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Extracting the maximum k times from a max-heap takes O(k log n) time."
+    },
+    {
+        "id": 272,
+        "question": "Which data structure is used to implement a treap with efficient split and merge operations?",
+        "options": [
+            "Array",
+            "Binary Search Tree",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A treap is a binary search tree with random priorities, supporting efficient split and merge."
+    },
+    {
+        "id": 273,
+        "question": "What is the time complexity of the Boyer-Moore Majority Vote algorithm?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Boyer-Moore Majority Vote algorithm finds the majority element in O(n) time."
+    },
+    {
+        "id": 274,
+        "question": "Which algorithm is used to find the maximum flow in a bipartite graph?",
+        "options": [
+            "Ford-Fulkerson",
+            "Dinic’s",
+            "Both Ford-Fulkerson and Dinic’s",
+            "Kruskal’s"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Both Ford-Fulkerson and Dinic’s can compute the maximum flow in a bipartite graph."
+    },
+    {
+        "id": 275,
+        "question": "What is the space complexity of a trie for storing a single string of length n?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A trie for a single string of length n requires O(n) space to store its characters."
+    },
+    {
+        "id": 276,
+        "question": "Which algorithm is used to find the minimum number of operations to sort an array?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Cycle Detection",
+            "Backtracking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Cycle detection in the permutation finds the minimum number of swaps to sort an array."
+    },
+    {
+        "id": 277,
+        "question": "What is the time complexity of checking if a binary tree is a full binary tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Checking if a binary tree is full requires verifying each node has 0 or 2 children, taking O(n) time."
+    },
+    {
+        "id": 278,
+        "question": "Which data structure is used to implement a scapegoat tree?",
+        "options": [
+            "Array",
+            "Binary Search Tree",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A scapegoat tree is a self-balancing binary search tree that rebuilds unbalanced subtrees."
+    },
+    {
+        "id": 279,
+        "question": "What is the time complexity of the KMP algorithm for pattern searching?",
+        "options": [
+            "O(n)",
+            "O(m + n)",
+            "O(m * n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "KMP takes O(m) to build the prefix table and O(n) to search, where m is pattern length and n is text length."
+    },
+    {
+        "id": 280,
+        "question": "Which algorithm is used to find the maximum sum subarray in a circular array?",
+        "options": [
+            "Kadane’s",
+            "Dynamic Programming",
+            "Greedy",
+            "Both Kadane’s and Dynamic Programming"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Kadane’s algorithm is modified to handle circular arrays by considering the total sum minus the minimum subarray."
+    },
+    {
+        "id": 281,
+        "question": "What is the time complexity of finding the topological sort of a DAG using DFS?",
+        "options": [
+            "O(V)",
+            "O(V + E)",
+            "O(V^2)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Topological sort using DFS takes O(V + E) time to traverse the graph."
+    },
+    {
+        "id": 282,
+        "question": "Which data structure is used to implement a persistent segment tree?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Tree with Path Copying",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Persistent segment trees use path copying to maintain multiple versions of the tree."
+    },
+    {
+        "id": 283,
+        "question": "What is the time complexity of the Longest Path problem in a DAG?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(V + E)",
+            "O(V^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The longest path in a DAG is found using topological sort and dynamic programming in O(V + E) time."
+    },
+    {
+        "id": 284,
+        "question": "Which algorithm is used to find the minimum number of inversions in an array?",
+        "options": [
+            "Bubble Sort",
+            "Merge Sort",
+            "Quick Sort",
+            "Heap Sort"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Merge Sort can be modified to count inversions in O(n log n) time during the merge step."
+    },
+    {
+        "id": 285,
+        "question": "What is the time complexity of inserting into a B-tree?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "B-trees maintain balance, ensuring O(log n) insertion time due to their multi-way structure."
+    },
+    {
+        "id": 286,
+        "question": "Which data structure is used to implement a dynamic connectivity structure?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Disjoint Set",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Disjoint Set (Union-Find) efficiently handles dynamic connectivity queries."
+    },
+    {
+        "id": 287,
+        "question": "What is the time complexity of the Sweep Line algorithm for line segment intersections?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Sweep Line algorithm processes events in O(n log n) time using a balanced BST."
+    },
+    {
+        "id": 288,
+        "question": "Which algorithm is used to find the minimum number of operations to make an array sorted?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Cycle Detection",
+            "Backtracking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Cycle detection in the permutation graph finds the minimum swaps to sort an array."
+    },
+    {
+        "id": 289,
+        "question": "What is the space complexity of a Fenwick Tree for range sum queries?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A Fenwick Tree requires O(n) space to store the tree array for n elements."
+    },
+    {
+        "id": 290,
+        "question": "Which data structure is used to implement a compressed suffix trie?",
+        "options": [
+            "Array",
+            "Tree",
+            "Hash Map",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A compressed suffix trie is a tree that merges single-child paths to save space."
+    },
+    {
+        "id": 291,
+        "question": "What is the time complexity of the Ford-Fulkerson algorithm with DFS for maximum flow?",
+        "options": [
+            "O(V E)",
+            "O(V^2 E)",
+            "O(|f| * E)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Ford-Fulkerson with DFS runs in O(|f| * E) time, where |f| is the maximum flow value."
+    },
+    {
+        "id": 292,
+        "question": "Which algorithm is used to find the maximum sum path in a binary tree?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Dynamic Programming",
+            "Both DFS and Dynamic Programming"
+        ],
+        "correctAnswer": 3,
+        "explanation": "DFS with dynamic programming computes the maximum sum path in O(n) time."
+    },
+    {
+        "id": 293,
+        "question": "What is the time complexity of checking if a graph is strongly connected?",
+        "options": [
+            "O(V)",
+            "O(V + E)",
+            "O(V^2)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Using DFS or BFS from a vertex and its reverse graph, strong connectivity is checked in O(V + E)."
+    },
+    {
+        "id": 294,
+        "question": "Which data structure is used to implement a dynamic median data structure?",
+        "options": [
+            "Two Heaps",
+            "Array",
+            "Linked List",
+            "Stack"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Two heaps (max-heap and min-heap) maintain a dynamic median in O(log n) per operation."
+    },
+    {
+        "id": 295,
+        "question": "What is the time complexity of the Closest Pair of Points algorithm in 2D using divide and conquer?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The divide-and-conquer approach for the closest pair in 2D takes O(n log n) time."
+    },
+    {
+        "id": 296,
+        "question": "Which algorithm is used to find the minimum number of operations to make an array palindrome?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming computes the minimum operations to make an array palindrome in O(n^2) time."
+    },
+    {
+        "id": 297,
+        "question": "What is the time complexity of finding the kth smallest element in a BST with augmented data?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "With augmented data (subtree sizes), the kth smallest element in a BST is found in O(log n) time."
+    },
+    {
+        "id": 298,
+        "question": "Which data structure is used to implement a centroid decomposition of a tree?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Tree",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Centroid decomposition uses the tree structure to divide it into smaller subtrees."
+    },
+    {
+        "id": 299,
+        "question": "What is the time complexity of the Suffix Tree construction using McCreight’s algorithm?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "McCreight’s algorithm constructs a suffix tree in O(n) time for a string of length n."
+    },
+    {
+        "id": 300,
+        "question": "Which algorithm is used to find the minimum number of operations to make a binary string alternating?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A greedy approach compares the string with alternating patterns in O(n) time."
+    },
+    {
+        "id": 301,
+        "question": "What is the time complexity of finding the maximum matching in a general graph?",
+        "options": [
+            "O(V E)",
+            "O(V^2 E)",
+            "O(V^3)",
+            "O(V^4)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Blossom algorithm finds the maximum matching in a general graph in O(V^3) time."
+    },
+    {
+        "id": 302,
+        "question": "Which data structure is used to implement a van Emde Boas tree?",
+        "options": [
+            "Array",
+            "Binary Tree",
+            "Recursive Structure",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A van Emde Boas tree uses a recursive structure to support fast integer operations."
+    },
+    {
+        "id": 303,
+        "question": "What is the time complexity of the Longest Increasing Subsequence problem using a segment tree?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Using a segment tree, LIS can be solved in O(n log n) time for range maximum queries."
+    },
+    {
+        "id": 304,
+        "question": "Which algorithm is used to find the minimum number of operations to make a tree rooted?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "DFS",
+            "Backtracking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "DFS with dynamic programming computes the minimum operations to root a tree in O(n) time."
+    },
+    {
+        "id": 305,
+        "question": "What is the space complexity of a Red-Black tree for n nodes?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A Red-Black tree requires O(n) space to store n nodes with color and pointer information."
+    },
+    {
+        "id": 306,
+        "question": "Which data structure is used to implement a dynamic convex hull?",
+        "options": [
+            "Array",
+            "Balanced BST",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A balanced BST like a treap maintains a dynamic convex hull for efficient queries."
+    },
+    {
+        "id": 307,
+        "question": "What is the time complexity of the Minimum Cost Flow problem using the Successive Shortest Path algorithm?",
+        "options": [
+            "O(V E)",
+            "O(V^2 E)",
+            "O(V E log V)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Successive Shortest Path algorithm runs in O(V E log V) time using Dijkstra’s for shortest paths."
+    },
+    {
+        "id": 308,
+        "question": "Which algorithm is used to find the minimum number of operations to make an array strictly increasing?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming computes the minimum operations to make an array strictly increasing in O(n^2) time."
+    },
+    {
+        "id": 309,
+        "question": "What is the time complexity of finding the shortest path in a DAG with negative weights?",
+        "options": [
+            "O(V)",
+            "O(V + E)",
+            "O(V^2)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Topological sort with dynamic programming finds the shortest path in a DAG in O(V + E) time."
+    },
+    {
+        "id": 310,
+        "question": "Which data structure is used to implement a persistent disjoint set?",
+        "options": [
+            "Array",
+            "Linked List",
+            "Tree with Path Copying",
+            "Heap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Persistent disjoint sets use trees with path copying to maintain previous states."
+    },
+    {
+        "id": 311,
+        "question": "What is the time complexity of the Closest Pair of Points algorithm in 3D using divide and conquer?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(n^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The divide-and-conquer approach for the closest pair in 3D takes O(n log n) time."
+    },
+    {
+        "id": 312,
+        "question": "Which algorithm is used to find the minimum number of operations to balance a binary tree?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "DFS",
+            "Backtracking"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dynamic programming with DFS computes the minimum operations to balance a binary tree in O(n) time."
+    },
+    {
+        "id": 313,
+        "question": "What is the space complexity of a suffix tree for a string of length n?",
+        "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A suffix tree requires O(n) space to store all suffixes of a string of length n."
+    },
+    {
+        "id": 314,
+        "question": "Which data structure is used to implement a dynamic order statistics tree?",
+        "options": [
+            "Array",
+            "Red-Black Tree",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A Red-Black tree with augmented data supports dynamic order statistics in O(log n) time."
+    },
+    {
+        "id": 315,
+        "question": "What is the time complexity of the Longest Common Prefix problem using binary search?",
+        "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(m * n * log m)",
+            "O(n^2)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Binary search on the length of the prefix takes O(m * n * log m), where m is the string length and n is the number of strings."
+    },
+    {
+        "id": 316,
+        "question": "Which algorithm is used to find the minimum number of operations to make a graph connected?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Kruskal’s",
+            "Backtracking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Kruskal’s algorithm finds the minimum spanning tree, determining the minimum edges to make a graph connected."
+    },
+    {
+        "id": 317,
+        "question": "What is the time complexity of finding the diameter of a graph?",
+        "options": [
+            "O(V)",
+            "O(V + E)",
+            "O(V^2)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Using BFS or DFS from each vertex, the diameter of a graph is found in O(V^2) time for unweighted graphs."
+    },
+    {
+        "id": 318,
+        "question": "Which data structure is used to implement a dynamic interval tree?",
+        "options": [
+            "Array",
+            "Balanced BST",
+            "Heap",
+            "Stack"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A balanced BST like a Red-Black tree supports dynamic interval queries in O(log n) time."
+    },
+    {
+        "id": 319,
+        "question": "What is the time complexity of the Minimum Spanning Tree problem using Boruvka’s algorithm?",
+        "options": [
+            "O(V)",
+            "O(E log V)",
+            "O(V^2)",
+            "O(V^3)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Boruvka’s algorithm runs in O(E log V) time for finding the minimum spanning tree."
+    },
+    {
+        "id": 320,
+        "question": "Which algorithm is used to find the minimum number of operations to make a string sorted?",
+        "options": [
+            "Greedy",
+            "Dynamic Programming",
+            "Cycle Detection",
+            "Backtracking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Cycle detection in the permutation graph finds the minimum swaps to sort a string."
+    }
+]
